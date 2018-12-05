@@ -19,4 +19,10 @@
 ![7](https://user-images.githubusercontent.com/42488110/49498930-a90e4b00-f892-11e8-8b7e-58f4155079dd.PNG)
 
 
+![8](https://user-images.githubusercontent.com/42488110/49499133-3ce01700-f893-11e8-81ce-c499ae4defe8.PNG)
+
+
+
+![6](https://user-images.githubusercontent.com/42488110/49499163-4a959c80-f893-11e8-8d40-1cb200640c3c.PNG)
+
 
