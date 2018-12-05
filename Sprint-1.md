@@ -25,4 +25,7 @@
 
 ![6](https://user-images.githubusercontent.com/42488110/49499163-4a959c80-f893-11e8-8d40-1cb200640c3c.PNG)
 
+1) Sprint 💯 
 
+
+![whatsapp image 2018-12-05 at 1 52 12 pm](https://user-images.githubusercontent.com/42488110/49499823-263abf80-f895-11e8-81e5-562f75c9658c.jpeg)
