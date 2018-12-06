@@ -1,0 +1,2 @@
+# Abstract
+   We desinged a missile launcher which is rugged and all terrain movable. It has a proper elctronic interface with platforms's command and control system. The system is controled using self built MIT app. It is capable of  inflecting a satisfactory degree of damage to the target or intercept and accordingly the system can move forward, backward, left , right as and when required. The turret is 360' degree rotatble. We have used gear machanism to trigger and launch missile, here balls are used as missiles. The system can launch missiles simultaneously. 
